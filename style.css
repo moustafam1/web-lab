@@ -1,0 +1,88 @@
+:root {
+  --brown: #6f4e37;
+  --cream: #fdf6ec;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+/* the dark theme: used when <body> has the class "dark" */
+body.dark {
+  background: #1e1e1e;
+  color: #eee;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: var(--brown);
+  color: white;
+}
+header h1 { margin: 0; flex: 1; }
+#badge {
+  background: #e9c46a;
+  color: #222;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-weight: bold;
+}
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  background: #222;
+  color: white;
+}
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+#search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+#menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.item {
+  background: white;
+  color: #222;
+  border-radius: 8px;
+  padding: 1rem;
+  border-top: 4px solid var(--brown);
+}
+.item h3 { margin: 0 0 0.3rem; }
+.add { background: var(--brown); }
+/* an item with the hidden attribute disappears */
+[hidden] { display: none !important; }
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 320px;
+}
+form input, form select { padding: 0.5rem; }
+#msg { font-weight: bold; }
+#msg.error { color: #c62828; }
+#msg.ok { color: #2e7d32; }
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--brown);
+  color: white;
+  margin-top: 2rem;
+}
+@media (max-width: 600px) {
+  #menu { grid-template-columns: 1fr 1fr; }
+}

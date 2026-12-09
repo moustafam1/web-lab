@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GU Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>GU Cafe</h1>
+    <span id="badge">Order: 0</span>
+    <button id="theme">Dark mode</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Menu</h2>
+      <input id="search" placeholder="Search the menu">
+      <div id="menu">
+        <article class="item" data-name="Espresso" data-price="25">
+          <h3>Espresso</h3><p>25 EGP</p><button class="add">Add</button>
+        </article>
+        <article class="item" data-name="Latte" data-price="40">
+          <h3>Latte</h3><p>40 EGP</p><button class="add">Add</button>
+        </article>
+        <article class="item" data-name="Mocha" data-price="45">
+          <h3>Mocha</h3><p>45 EGP</p><button class="add">Add</button>
+        </article>
+        <article class="item" data-name="Tea" data-price="15">
+          <h3>Tea</h3><p>15 EGP</p><button class="add">Add</button>
+        </article>
+        <article class="item" data-name="Croissant" data-price="30">
+          <h3>Croissant</h3><p>30 EGP</p><button class="add">Add</button>
+        </article>
+        <article class="item" data-name="Muffin" data-price="35">
+          <h3>Muffin</h3><p>35 EGP</p><button class="add">Add</button>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Pick up your order</h2>
+      <form id="order-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name">
+        <label for="time">Pick-up time</label>
+        <select id="time" name="time">
+          <option>10:00</option>
+          <option>12:00</option>
+          <option>14:00</option>
+        </select>
+        <button type="submit">Send order</button>
+      </form>
+      <p id="msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GU Cafe</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
